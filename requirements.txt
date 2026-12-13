@@ -1,0 +1,7 @@
+requests
+trafilatura
+readability-lxml
+beautifulsoup4
+lxml
+pydantic
+llama-cpp-python
